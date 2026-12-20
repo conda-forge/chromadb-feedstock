@@ -1,5 +1,5 @@
 bot:
-  inspection: update-grayskull
+  inspection: update
 provider:
   linux_aarch64: default
   osx_arm64: default
